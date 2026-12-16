@@ -1,0 +1,8 @@
+.claude/
+.venv/
+__pycache__/
+.ruff_cache/
+*.csv
+*.jsonl
+*.env*
+runs/
